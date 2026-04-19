@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "neurobuilder-core": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bin/neuro-mcp-server.js"
+      ],
+      "env": {
+        "NEUROBUILDER_DATA_DIR": "${CLAUDE_PLUGIN_DATA}",
+        "NEUROBUILDER_GRAPH_PATH": "${CLAUDE_PLUGIN_ROOT}/data/knowledge-graph.json",
+        "NEUROBUILDER_MODULES_PATH": "${CLAUDE_PLUGIN_ROOT}/data/modules.json",
+        "NEUROBUILDER_CHALLENGES_PATH": "${CLAUDE_PLUGIN_ROOT}/data/challenges.json",
+        "NEUROBUILDER_CARDS_PATH": "${CLAUDE_PLUGIN_ROOT}/data/knowledge-cards.json",
+        "NEUROBUILDER_PROFILE_QUESTIONS_PATH": "${CLAUDE_PLUGIN_ROOT}/data/profile-questions.json"
+      }
+    }
+  }
+}

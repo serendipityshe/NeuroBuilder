@@ -1,0 +1,12 @@
+{
+  "hooks": [
+    {
+      "event": "UserPromptSubmit",
+      "purpose": "Collect prompt-level cognitive signals for the NeuroBuilder profile."
+    },
+    {
+      "event": "PreToolUse",
+      "purpose": "Collect tool-level behavior signals before Claude Code uses a tool."
+    }
+  ]
+}

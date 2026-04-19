@@ -1,0 +1,32 @@
+[
+  {
+    "id": "observe_001",
+    "title": "微光差异识别",
+    "type": "observe"
+  },
+  {
+    "id": "relation_001",
+    "title": "全局关系判断",
+    "type": "relation"
+  },
+  {
+    "id": "memory_001",
+    "title": "短序列回响",
+    "type": "memory"
+  },
+  {
+    "id": "pattern_001",
+    "title": "模式归纳试炼",
+    "type": "abstraction"
+  },
+  {
+    "id": "stability_001",
+    "title": "稳定输出校准",
+    "type": "stability"
+  },
+  {
+    "id": "explore_001",
+    "title": "探索分支试投",
+    "type": "exploration"
+  }
+]

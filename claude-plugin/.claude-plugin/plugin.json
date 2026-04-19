@@ -1,0 +1,9 @@
+{
+  "name": "neurobuilder",
+  "description": "A Claude Code neural companion plugin for cognitive growth, micro-challenges, and AI knowledge progression.",
+  "version": "0.1.0",
+  "author": {
+    "name": "NeuroBuilder"
+  },
+  "license": "UNLICENSED"
+}

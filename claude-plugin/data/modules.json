@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hawk_eye",
+    "title": "鹰眼感知",
+    "dimension": "detail"
+  },
+  {
+    "id": "global_sense",
+    "title": "全域感应",
+    "dimension": "global"
+  },
+  {
+    "id": "memory_loop",
+    "title": "记忆回路",
+    "dimension": "memory"
+  },
+  {
+    "id": "induction_core",
+    "title": "归纳核心",
+    "dimension": "abstraction"
+  },
+  {
+    "id": "stability_anchor",
+    "title": "稳定锚点",
+    "dimension": "stability"
+  },
+  {
+    "id": "exploration_pulse",
+    "title": "探索脉冲",
+    "dimension": "exploration"
+  }
+]

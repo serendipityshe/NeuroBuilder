@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "nodes": [
+    {
+      "id": "concept_local_features",
+      "type": "concept",
+      "title": "局部特征"
+    },
+    {
+      "id": "concept_global_relations",
+      "type": "concept",
+      "title": "全局关系"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_local_global_contrast",
+      "from": "concept_local_features",
+      "to": "concept_global_relations",
+      "type": "contrasts_with"
+    }
+  ]
+}
